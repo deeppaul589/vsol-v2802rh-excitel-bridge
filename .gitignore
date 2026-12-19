@@ -1,0 +1,6 @@
+# Never commit personal backups, raw serial logs, or editor lockfiles
+*.log
+config*.img
+.~lock.*
+.DS_Store
+Thumbs.db
